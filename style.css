@@ -1,4 +1,8 @@
 
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -7,6 +11,7 @@
 
 html {
     scroll-behavior: smooth;
+    width: 100%;
 }
 
 body {
@@ -15,13 +20,42 @@ body {
     color: #333;
     line-height: 1.7;
     min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
     display: flex;
     flex-direction: column;
     text-align: center;
 }
 
+/* Remove as bolinhas das listas */
+
+ul, ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+}
+
+/* Ajuste geral das imagens */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
 main {
     flex: 1;
+    width: 100%;
 }
 
 header {
@@ -61,6 +95,10 @@ nav a:hover {
     background-color: rgba(255,255,255,0.2);
     border-radius: 20px;
 }
+
+/* =================================
+   BANNER
+================================= */
 
 .banner {
     background-image:
@@ -121,7 +159,12 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
+/* =================================
+   PÁGINAS E CONTEÚDOS
+================================= */
+
 .conteudo {
+    width: 90%;
     max-width: 1000px;
     margin: 40px auto;
     padding: 25px;
@@ -129,13 +172,14 @@ nav a:hover {
 }
 
 .pagina {
-    max-width: 1000px;
     width: 90%;
+    max-width: 1000px;
     margin: 40px auto;
     padding: 30px;
     background-color: white;
     border-radius: 15px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: center;
 }
 
 .pagina h2,
@@ -149,13 +193,21 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
+/* =================================
+   CAIXAS E POGUES
+================================= */
+
 .caixa,
 .pogue-box {
+    width: 100%;
+    max-width: 100%;
     background-color: white;
     padding: 22px;
-    margin-top: 25px;
+    margin: 25px auto 0;
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(177,76,8,0.15);
+    text-align: center;
+    overflow: hidden;
 }
 
 .caixa h3,
@@ -163,6 +215,21 @@ nav a:hover {
     color: #ce7928;
     margin-bottom: 15px;
 }
+
+/* Imagens dentro dos cartões */
+
+.pogue-box img,
+.caixa img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* =================================
+   CARDS
+================================= */
 
 .cards {
     display: grid;
@@ -198,9 +265,13 @@ nav a:hover {
     margin: 15px 0 10px;
 }
 
+/* =================================
+   TEMPORADAS
+================================= */
+
 .temporadas {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
 }
 
@@ -216,9 +287,13 @@ nav a:hover {
     margin-bottom: 12px;
 }
 
+/* =================================
+   CURIOSIDADES
+================================= */
+
 .curiosidades {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
 }
 
@@ -234,6 +309,10 @@ nav a:hover {
     margin-bottom: 12px;
 }
 
+/* =================================
+   TEXTOS PRINCIPAIS
+================================= */
+
 main > h2 {
     font-size: 32px;
     color: #bd7625;
@@ -241,11 +320,16 @@ main > h2 {
 }
 
 main > p {
+    width: 90%;
     max-width: 900px;
     margin: 0 auto 25px;
     font-size: 17px;
     line-height: 1.8;
 }
+
+/* =================================
+   RODAPÉ
+================================= */
 
 footer {
     background-color: #d98632;
@@ -253,7 +337,12 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: auto;
+    width: 100%;
 }
+
+/* =================================
+   TABLETS E CELULARES
+================================= */
 
 @media (max-width: 768px) {
 
@@ -310,6 +399,23 @@ footer {
         padding: 20px;
     }
 
+    .conteudo {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .pogue-box,
+    .caixa {
+        width: 100%;
+        padding: 18px 12px;
+    }
+
+    .pogue-box img,
+    .caixa img {
+        width: 100%;
+        height: auto;
+    }
+
     main > h2 {
         font-size: 25px;
     }
@@ -317,5 +423,46 @@ footer {
     main > p {
         font-size: 15px;
         padding: 0 10px;
+    }
+}
+
+/* =================================
+   CELULARES PEQUENOS
+================================= */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .pagina {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .pogue-box {
+        padding: 15px 10px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    footer {
+        padding: 18px 10px;
     }
 }
