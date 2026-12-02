@@ -1,8 +1,4 @@
 
-/* =================================
-   CONFIGURAÇÕES GERAIS
-================================= */
-
 * {
     margin: 0;
     padding: 0;
@@ -27,8 +23,6 @@ body {
     text-align: center;
 }
 
-/* Remove as bolinhas das listas */
-
 ul, ol {
     list-style: none;
     padding: 0;
@@ -39,8 +33,6 @@ li {
     list-style: none;
 }
 
-/* Ajuste geral das imagens */
-
 img {
     max-width: 100%;
     height: auto;
@@ -48,10 +40,6 @@ img {
     margin-left: auto;
     margin-right: auto;
 }
-
-/* =================================
-   CONTEÚDO PRINCIPAL
-================================= */
 
 main {
     flex: 1;
@@ -95,10 +83,6 @@ nav a:hover {
     background-color: rgba(255,255,255,0.2);
     border-radius: 20px;
 }
-
-/* =================================
-   BANNER
-================================= */
 
 .banner {
     background-image:
@@ -159,10 +143,6 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
-/* =================================
-   PÁGINAS E CONTEÚDOS
-================================= */
-
 .conteudo {
     width: 90%;
     max-width: 1000px;
@@ -193,10 +173,6 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-/* =================================
-   CAIXAS E POGUES
-================================= */
-
 .caixa,
 .pogue-box {
     width: 100%;
@@ -216,8 +192,6 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-/* Imagens dentro dos cartões */
-
 .pogue-box img,
 .caixa img {
     width: 100%;
@@ -226,10 +200,6 @@ nav a:hover {
     object-fit: contain;
     margin: 0 auto;
 }
-
-/* =================================
-   CARDS
-================================= */
 
 .cards {
     display: grid;
@@ -265,10 +235,6 @@ nav a:hover {
     margin: 15px 0 10px;
 }
 
-/* =================================
-   TEMPORADAS
-================================= */
-
 .temporadas {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -286,10 +252,6 @@ nav a:hover {
     color: #ce7928;
     margin-bottom: 12px;
 }
-
-/* =================================
-   CURIOSIDADES
-================================= */
 
 .curiosidades {
     display: grid;
@@ -309,10 +271,6 @@ nav a:hover {
     margin-bottom: 12px;
 }
 
-/* =================================
-   TEXTOS PRINCIPAIS
-================================= */
-
 main > h2 {
     font-size: 32px;
     color: #bd7625;
@@ -327,10 +285,6 @@ main > p {
     line-height: 1.8;
 }
 
-/* =================================
-   RODAPÉ
-================================= */
-
 footer {
     background-color: #d98632;
     color: white;
@@ -339,10 +293,6 @@ footer {
     margin-top: auto;
     width: 100%;
 }
-
-/* =================================
-   TABLETS E CELULARES
-================================= */
 
 @media (max-width: 768px) {
 
@@ -425,10 +375,6 @@ footer {
         padding: 0 10px;
     }
 }
-
-/* =================================
-   CELULARES PEQUENOS
-================================= */
 
 @media (max-width: 480px) {
 
