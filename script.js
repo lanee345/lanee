@@ -1,16 +1,15 @@
-let cards = document.querySelectorAll(".card");
 
-cards.forEach(card => {
+let cards = document.querySelectorAll("div");
 
-    card.onmouseover = function() {
-        this.style.transform = "translateY(-8px)";
-        this.style.transition = "0.3s ease";
-        this.style.boxShadow = "0 8px 18px rgba(0,0,0,0.20)";
+for (let i = 0; i < cards.length; i++) {
+
+    cards[i].onmouseover = function() {
+        this.style.transform = "scale(1.03)";
+        this.style.transition = "0.3s";
     };
 
-    card.onmouseout = function() {
-        this.style.transform = "translateY(0)";
-        this.style.boxShadow = "none";
+    cards[i].onmouseout = function() {
+        this.style.transform = "scale(1)";
     };
 
-});
+}
