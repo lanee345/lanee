@@ -1,4 +1,4 @@
-const menus = document.querySelectorAll('.personagens');
+const menus = document.querySelectorAll('.personagem');
 
 menus.forEach(menu => {
     menu.addEventListener('mouseenter', () => {
