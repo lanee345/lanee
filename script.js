@@ -8,8 +8,8 @@ imagens.forEach(function(imagem) {
     imagem.addEventListener("mouseleave", function() {
         imagem.style.transform = "translateY(0)";
     });
-const menus = document.querySelectorAll("nav a");
-
+    
+const menus = document.querySelectorAll("nav");
 menus.forEach(function(menu) {
 
     menu.addEventListener("mouseenter", function() {
