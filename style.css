@@ -269,15 +269,6 @@ footer {
     }
 }
 
-ul, ol {
-    list-style-type: none;
-    padding:0;
-    margin:0;
-}
-li: marker {
-    content: "";
-}
-
 .cards .card img {
     transition: transform 0.3s ease;
 }
