@@ -273,6 +273,6 @@ footer {
         padding: 18px 10px;
     }
 }
-.card img {
+.cards .card img {
     transition: transform 0.3s ease;
 }
