@@ -1,14 +1,13 @@
-function mostrarCuriosidade() {
+const imagens = document.querySelectorAll(".card img");
 
-    let curiosidades = [
-        "A série se passa na Carolina do Norte.",
-        "John B é o protagonista da história.",
-        "JJ é um dos melhores amigos de John B.",
-        "Os Pogues são conhecidos como um grupo de amigos."
-    ];
+imagens.forEach(function(imagem) {
 
-    let numero = Math.floor(Math.random() * curiosidades.length);
+    imagem.addEventListener("mouseenter", function() {
+        imagem.style.transform = "translateY(-10px)";
+    });
 
-    document.getElementById("curiosidade").innerHTML =
-        curiosidades[numero];
-}
+    imagem.addEventListener("mouseleave", function() {
+        imagem.style.transform = "translateY(0)";
+    });
+
+});
