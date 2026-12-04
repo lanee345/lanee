@@ -1,15 +1,14 @@
+function mostrarCuriosidade() {
 
-let cards = document.querySelectorAll("div");
+    let curiosidades = [
+        "A série se passa na Carolina do Norte.",
+        "John B é o protagonista da história.",
+        "JJ é um dos melhores amigos de John B.",
+        "Os Pogues são conhecidos como um grupo de amigos."
+    ];
 
-for (let i = 0; i < cards.length; i++) {
+    let numero = Math.floor(Math.random() * curiosidades.length);
 
-    cards[i].onmouseover = function() {
-        this.style.transform = "scale(1.03)";
-        this.style.transition = "0.3s";
-    };
-
-    cards[i].onmouseout = function() {
-        this.style.transform = "scale(1)";
-    };
-
+    document.getElementById("curiosidade").innerHTML =
+        curiosidades[numero];
 }
