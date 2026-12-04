@@ -1,8 +1,3 @@
-alert("Script conectado!");
-
-alert("Imagens: " + document.querySelectorAll(".cards .card img").length +
-" | Menus: " + document.querySelectorAll("nav a").length);
-
 const imagens = document.querySelectorAll(".cards .card img");
 imagens.forEach(function(imagem) {
 
