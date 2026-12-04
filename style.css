@@ -277,6 +277,6 @@ footer {
 .cards .card img {
     transition: transform 0.3s ease;
 }
-nav a {
+nav {
     transition: box-shadow 0.3s ease;
 }
