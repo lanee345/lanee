@@ -9,7 +9,7 @@ imagens.forEach(function(imagem) {
         imagem.style.transform = "translateY(0)";
     });
     
-const menus = document.querySelectorAll("nav");
+const menus = document.querySelectorAll("nav a");
 menus.forEach(function(menu) {
 
     menu.addEventListener("mouseenter", function() {
