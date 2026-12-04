@@ -14,11 +14,6 @@ body {
     text-align: center;
     overflow-x: hidden;
 }
-ul, ol {
-    list-style: none;
-    padding:0;
-    margin:0;
-}
 main {
     flex: 1;
     width: 100%;
@@ -272,6 +267,12 @@ footer {
     footer {
         padding: 18px 10px;
     }
+}
+
+ul, ol {
+    list-style-type: none;
+    padding:0;
+    margin:0;
 }
 
 .cards .card img {
