@@ -8,7 +8,7 @@ imagens.forEach(function(imagem) {
     imagem.addEventListener("mouseleave", function() {
         imagem.style.transform = "translateY(0)";
     });
-    
+ });   
 const menus = document.querySelectorAll("nav a");
 menus.forEach(function(menu) {
 
@@ -19,3 +19,4 @@ menus.forEach(function(menu) {
     menu.addEventListener("mouseleave", function() {
         menu.style.boxShadow = "none";
     });
+});
