@@ -1,4 +1,4 @@
-const imagens = document.querySelectorAll(".card img");
+const imagens = document.querySelectorAll(".cards .card img");
 
 imagens.forEach(function(imagem) {
 
