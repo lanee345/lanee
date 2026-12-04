@@ -277,6 +277,8 @@ footer {
 .cards .card img {
     transition: transform 0.3s ease;
 }
-nav {
+nav a {
+    display: inline-block;
     transition: box-shadow 0.3s ease;
+    border-radius: 5px;
 }
